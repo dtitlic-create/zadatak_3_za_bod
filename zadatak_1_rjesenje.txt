@@ -1,0 +1,20 @@
+ 1  pwd
+    2  touch zadatak_1_rjesenje.txt
+    3  touch skripta.sh
+    4  micro skripta.sh
+    5  ./skripta.sh /Users/dinotitlic/Documents/zadatak_3_za_bod/ .sh
+    6  chmod +x skripta.sh
+    7  ./skripta.sh /Users/dinotitlic/Documents/zadatak_3_za_bod/ .sh
+    8  ./skripta.sh /Users/dinotitlic/Documents/zadatak_3_za_bod/
+    9  micro skripta.sh
+   10  micro skripta.sh
+   11  ./skripta.sh /Users/dinotitlic/Documents/zadatak_3_za_bod/ .sh
+   12  micro skripta.sh
+   13  ./skripta.sh /Users/dinotitlic/Documents/zadatak_3_za_bod/ .txt
+   14  ./skripta.sh /Users/dinotitlic/Documents/zadatak_3_za_bod/ .js
+   15  micro skripta.sh
+   16  ./skripta.sh /Users/dinotitlic/Documents/zadatak_3_za_bod/ .js
+   17  micro skripta.sh
+   18  ./skripta.sh /Users/dinotitlic/Documents/zadatak_3_za_bod/ .js
+   19  ls
+   20  history

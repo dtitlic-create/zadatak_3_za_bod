@@ -1,0 +1,15 @@
+21  ls
+   22  micro zadatak_1_rjesenje.txt
+   23  pwd
+   24  touch skripta2.sh
+   25  touch zadatak_2_rjesenje.txt
+   26  chmod +x skripta2.sh
+   27  micro skripta2.sh
+   28  ./skripta2.sh 7
+   29  micro skripta2.sh
+   30  ./skripta2.sh 7
+   31  micro skripta2.sh
+   32  ./skripta2.sh 7
+   33  ls
+   34  cat brojevi.txt
+   35  history

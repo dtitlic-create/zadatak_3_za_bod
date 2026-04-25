@@ -1,0 +1,13 @@
+81  pwd
+   82  touch skripta5.sh
+   83  touch zadatak_5_rjesenje.txt
+   84  micro skripta5.sh
+   85  ./skripta5.sh
+   86  shmod +x skripta5.sh
+   87  chmod +x skripta5.sh
+   88  ./skripta5.sh
+   89  pwd
+   90  ./skripta5.sh /Users/dinotitlic/Documents/zadatak_3_za_bod
+   91  micro skripta5.sh
+   92  ./skripta5.sh /Users/dinotitlic/Documents/zadatak_3_za_bod
+   93  history

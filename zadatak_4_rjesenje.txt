@@ -1,0 +1,21 @@
+59  pwd
+   60  touch skripta4.sh
+   61  micro skripta4.sh
+   62  pwd
+   63  ./skripta4.sh /Users/dinotitlic/Documents/zadatak_3_za_bod
+   64  chmod +x skripta4.sh
+   65  ./skripta4.sh /Users/dinotitlic/Documents/zadatak_3_za_bod
+   66  micro skripta4.sh
+   67  ./skripta4.sh /Users/dinotitlic/Documents/zadatak_3_za_bod
+   68  micro skripta4.sh
+   69  ./skripta4.sh /Users/dinotitlic/Documents/zadatak_3_za_bod
+   70  micro skripta4.sh
+   71  ./skripta4.sh /Users/dinotitlic/Documents/zadatak_3_za_bod
+   72  micro skripta4.sh
+   73  ./skripta4.sh /Users/dinotitlic/Documents/zadatak_3_za_bod
+   74  micro skripta4.sh
+   75  ./skripta4.sh /Users/dinotitlic/Documents/zadatak_3_za_bod
+   76  ls
+   77  touc zadatak_4_rjesenje.txt
+   78  touch zadatak_4_rjesenje.txt
+   79  history

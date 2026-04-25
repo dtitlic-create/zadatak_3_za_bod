@@ -1,0 +1,20 @@
+38  mkdir folder_zadatak_3
+   39  cd folder_zadatak-3
+   40  touch OS3.md OS3.pdf
+   41  mkdir screenshots && cd screenshots
+   42  touch bash.png nano.png vim.png
+   43  cd ..
+   44  touch skripta3.sh
+   45  pwd
+   46  micro skripta3.sh
+   47  ./skripta3.sh
+   48  chmod +x skripta3.sh
+   49  ./skripta3.sh
+   50  micro skripta3.sh
+   51  ./skripta3.sh
+   52  ls
+   53  micro skripta3.sh
+   54  ./skripta3.sh
+   55  ls
+   56  touch zadatak_3_rjesenje.txt
+   57  history
